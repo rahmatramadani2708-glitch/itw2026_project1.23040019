@@ -725,7 +725,7 @@ body {
         left: 0;
         gap: 1rem;
         width: 100%;
-        border-bottom: 2px solid var(--text-color);
+        border-bottom: 1px solid var(--text-color);
         background-color: var(--bg-color);
         padding: 15px 25px;
         opacity: 0;
