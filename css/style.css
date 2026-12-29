@@ -113,13 +113,13 @@ body {
     max-width: none;
     margin: 0;
     min-height: calc(100vh - 72px);
-    background-image:
+    /* background-image:
         linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
         url("../asset/img/gofar_putri.jpeg");
     background-size: cover;
     background-position: center 20%;
     background-repeat: no-repeat;
-    border-bottom: 2px solid var(--text-color);
+    border-bottom: 2px solid var(--text-color); */
 }
 
 .hero-content {

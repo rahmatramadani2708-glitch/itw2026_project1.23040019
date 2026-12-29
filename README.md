@@ -22,9 +22,9 @@ Website portfolio pribadi single page untuk memperkenalkan profil, keahlian, kum
 - **Font**: `Georgia, 'Times New Roman', Times, serif` untuk kesan editorial/klasik yang selaras dengan tema retro.
 
 ## Kredit aset
-- Foto profil (`asset/img/gofar_hilman.jpeg`): [ganti dengan foto sendiri dan cantumkan keterangan/sumbernya]
-- Latar belakang Hero (`asset/img/gofar_putri.jpeg`): [ganti dengan foto sendiri dan cantumkan keterangan/sumbernya]
-- Gambar project (`asset/img/*.png` — `profile-hindia.png`, `sneakers.png`, `youtuber.png`): tangkapan layar karya latihan HTML & CSS pribadi (cantumkan keterangan/sumber tambahan bila perlu)
+- Foto profil (`asset/img/profil.webp`): [ganti dengan foto sendiri dan cantumkan keterangan/sumbernya]
+- Latar belakang Hero (`asset/img/gofar_putri.jpeg`, saat ini dikomentari di `css/style.css`): [ganti dengan foto sendiri dan cantumkan keterangan/sumbernya]
+- Gambar project (`asset/img/*.webp` — `hindia.webp`, `sneakers.webp`, `youtuber.webp`): tangkapan layar karya latihan HTML & CSS pribadi (cantumkan keterangan/sumber tambahan bila perlu)
 - Ikon Email, Instagram, dan GitHub: ikon SVG sederhana yang ditulis inline di `index.html`.
 
 ## AI Log
