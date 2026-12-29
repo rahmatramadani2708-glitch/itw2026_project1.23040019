@@ -24,7 +24,7 @@ Website portfolio pribadi single page untuk memperkenalkan profil, keahlian, kum
 ## Kredit aset
 - Foto profil (`asset/img/gofar_hilman.jpeg`): [ganti dengan foto sendiri dan cantumkan keterangan/sumbernya]
 - Latar belakang Hero (`asset/img/gofar_putri.jpeg`): [ganti dengan foto sendiri dan cantumkan keterangan/sumbernya]
-- Gambar project (`assets/*.webp` — `profile-hindia.webp`, `sneackers.webp`, `streamer.webp`): [tambahkan file gambar karya ke folder `assets/` dan cantumkan sumber/keterangan lisensinya]
+- Gambar project (`asset/img/*.png` — `profile-hindia.png`, `sneakers.png`, `streamer.png`): tangkapan layar karya latihan HTML & CSS pribadi (cantumkan keterangan/sumber tambahan bila perlu)
 - Ikon Email, Instagram, dan GitHub: ikon SVG sederhana yang ditulis inline di `index.html`.
 
 ## AI Log
