@@ -3,7 +3,7 @@
 - Nama  : Rahmat Ramadani
 - NIM   : 263040019
 - Kelas : [isi kelas]
-- Live  : https://rahmatramadani2708-glitch.github.io/itw2026_project1_263040019/
+- Live  : https://rahmatramadani2708-glitch.github.io/itw2026_project1.263040019/
 
 ## Deskripsi
 Website portfolio pribadi single page untuk memperkenalkan profil, keahlian, kumpulan project latihan/karya, dan informasi kontak Rahmat Ramadani. Website ini dibangun hanya menggunakan HTML dan CSS tanpa JavaScript maupun framework CSS.
