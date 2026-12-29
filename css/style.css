@@ -3,8 +3,9 @@
     --surface-color: #1F395E;
     --text-color: #F3E6D3;
     --text-muted: #D8C7AE;
-    --accent-color: #C9411E;
-    --accent-soft: #F5A623;
+    --accent-color: #112745;
+    --accent-soft: #38bdf8;
+    --nav-accent: #71cef7;
     --font-main: Georgia, 'Times New Roman', Times, serif;
 }
 
@@ -35,7 +36,7 @@ body {
 }
 
 .retro-header {
-    border-bottom: 2px solid var(--text-color);
+    border-bottom: 1px solid var(--text-color);
     position: sticky;
     top: 0;
     z-index: 9999;
@@ -46,7 +47,7 @@ body {
     justify-content: space-between;
     align-items: center;
     max-width: 100%;
-    padding: 1rem 6%;
+    padding: 0.4rem 6%;
     background: linear-gradient(90deg, var(--bg-color) 0%, var(--surface-color) 50%, var(--bg-color) 100%);
     font-family: var(--font-main);
     position: relative;
@@ -76,7 +77,7 @@ body {
     text-decoration: none;
     color: var(--text-color);
     font-weight: 500;
-    padding-bottom: 4px;
+    padding-bottom: 2px;
     transition: color 0.25s ease;
 }
 
@@ -86,13 +87,13 @@ body {
     left: 0;
     bottom: 0;
     width: 0;
-    height: 3px;
-    background-color: var(--accent-color);
+    height: 2px;
+    background-color: var(--nav-accent);
     transition: width 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: var(--accent-soft);
+    color: var(--nav-accent);
 }
 
 .nav-links a:hover::after {
@@ -108,9 +109,17 @@ body {
     gap: 2rem;
     padding: clamp(3rem, 6vw, 4.5rem) 6%;
     scroll-margin-top: 72px;
-    max-width: 1200px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: none;
+    margin: 0;
     min-height: calc(100vh - 72px);
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+        url("../asset/img/gofar_putri.jpeg");
+    background-size: cover;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    border-bottom: 2px solid var(--text-color);
 }
 
 .hero-content {
@@ -118,31 +127,12 @@ body {
     animation: heroMasuk 0.65s ease both;
 }
 
-.hero-badge {
-    display: inline-block;
-    background-color: var(--surface-color);
-    color: var(--text-color);
-    font-size: 0.9rem;
-    padding: 0.4rem 1rem;
-    border: 2px solid var(--text-color);
-    border-radius: 50px;
-    margin: 0 0 1.25rem 0;
-    box-shadow: 2px 2px 0 var(--text-color);
-}
-
 .hero-title {
     font-size: clamp(2.1rem, 4.5vw, 3.2rem);
     line-height: 1.15;
     color: var(--text-color);
     margin: 0 0 1.25rem 0;
-}
-
-.hero-title span {
-    color: var(--accent-soft);
-    text-decoration: underline;
-    text-decoration-color: var(--accent-color);
-    text-decoration-thickness: 5px;
-    text-underline-offset: 6px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
 }
 
 .hero-deskripsi {
@@ -150,6 +140,7 @@ body {
     line-height: 1.7;
     color: var(--text-muted);
     margin: 0 0 2rem 0;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
 .hero-actions {
@@ -167,7 +158,7 @@ body {
     color: var(--text-color);
     border: 2px solid var(--text-color);
     border-radius: 50px;
-    box-shadow: 2px 2px 0 var(--text-color);
+    box-shadow: 2px 2px 0 #FFFFFF;
     display: inline-block;
     transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -181,7 +172,7 @@ body {
     transform: translateY(-2px);
     background-color: var(--accent-color);
     color: #FFF6E8;
-    box-shadow: 4px 4px 0 var(--text-color);
+    box-shadow: 4px 4px 0 #FFFFFF;
 }
 
 .hero-actions a.btn-utama:hover {
@@ -201,13 +192,13 @@ body {
     border: 6px solid var(--text-color);
     border-radius: 50%;
     overflow: hidden;
-    box-shadow: 6px 6px 0 var(--accent-color);
+    box-shadow: 6px 6px 0 #808080;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .retro-arch-wrapper:hover {
     transform: translateY(-4px);
-    box-shadow: 8px 8px 0 var(--accent-color);
+    box-shadow: 8px 8px 0 #808080;
 }
 
 .retro-arch-wrapper img {
@@ -227,7 +218,7 @@ body {
     padding: 3rem 6%;
     max-width: 1040px;
     margin: 0 auto;
-    scroll-margin-top: 72px;
+    scroll-margin-top: 10px;
 }
 
 .retro-about h2,
@@ -244,9 +235,9 @@ body {
 .about-container {
     width: 100%;
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 2.25rem;
-    align-items: start;
+    align-items: stretch;
 }
 
 .bio {
@@ -254,12 +245,11 @@ body {
     border: 2px solid var(--text-color);
     padding: 2rem;
     border-radius: 15px;
-    box-shadow: 5px 5px 0 var(--text-color);
+    box-shadow: 5px 5px 0 #FFFFFF;
 }
 
 .bio-info {
     background-color: var(--bg-color);
-    box-shadow: 5px 5px 0 var(--accent-color);
 }
 
 .about-badge {
@@ -272,19 +262,7 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 50px;
     margin-bottom: 1rem;
-    box-shadow: 2px 2px 0 var(--text-color);
-}
-
-.bio h3 {
-    margin: 0 0 1rem 0;
-}
-
-.bio h3 span {
-    color: var(--accent-soft);
-    text-decoration: underline;
-    text-decoration-color: var(--accent-color);
-    text-decoration-thickness: 4px;
-    text-underline-offset: 5px;
+    box-shadow: 2px 2px 0 #FFFFFF;
 }
 
 .bio p {
@@ -324,19 +302,13 @@ body {
     border-radius: 12px;
     padding: 1.5rem;
     text-align: center;
-    box-shadow: 4px 4px 0 var(--accent-color);
+    box-shadow: 4px 4px 0 #FFFFFF;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .skill-card:hover {
     transform: translateY(-2px);
-    box-shadow: 6px 6px 0 var(--text-color);
-}
-
-.skill-card h3 {
-    margin: 0 0 0.85rem 0;
-    font-size: 1.15rem;
-    color: var(--text-color);
+    box-shadow: 6px 6px 0 #FFFFFF;
 }
 
 .skill-tags {
@@ -378,7 +350,7 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 12px;
     padding: 12px;
-    box-shadow: 4px 4px 0 var(--text-color);
+    box-shadow: 4px 4px 0 #FFFFFF;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -387,7 +359,7 @@ body {
 
 .img-project li:hover {
     transform: translateY(-3px);
-    box-shadow: 6px 6px 0 var(--accent-color);
+    box-shadow: 6px 6px 0 #FFFFFF;
 }
 
 .img-project li a {
@@ -484,7 +456,7 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 15px;
     padding: 2rem;
-    box-shadow: 5px 5px 0 var(--text-color);
+    box-shadow: 5px 5px 0 #FFFFFF;
 }
 
 .contact-badge {
@@ -497,22 +469,13 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 50px;
     margin-bottom: 1rem;
-    box-shadow: 2px 2px 0 var(--text-color);
+    box-shadow: 2px 2px 0 #FFFFFF;
 }
 
 .contact-card h3 {
     font-size: clamp(1.35rem, 2.4vw, 1.75rem);
     line-height: 1.3;
-    color: var(--text-color);
     margin: 0 0 0.75rem 0;
-}
-
-.contact-card h3 span {
-    color: var(--accent-soft);
-    text-decoration: underline;
-    text-decoration-color: var(--accent-color);
-    text-decoration-thickness: 4px;
-    text-underline-offset: 5px;
 }
 
 .contact-card p {
@@ -555,7 +518,7 @@ body {
     font-family: inherit;
     font-size: 1rem;
     line-height: 1.5;
-    box-shadow: 3px 3px 0 var(--text-color);
+    box-shadow: 3px 3px 0 #FFFFFF;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -569,7 +532,7 @@ body {
 .form-group textarea:focus {
     outline: none;
     border-color: var(--accent-soft);
-    box-shadow: 4px 4px 0 var(--accent-color);
+    box-shadow: 4px 4px 0 #FFFFFF;
 }
 
 .form-group textarea {
@@ -590,7 +553,7 @@ body {
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
-    box-shadow: 4px 4px 0 var(--text-color);
+    box-shadow: 4px 4px 0 #FFFFFF;
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -598,12 +561,12 @@ body {
     background-color: var(--accent-soft);
     color: var(--bg-color);
     transform: translateY(-2px);
-    box-shadow: 6px 6px 0 var(--accent-color);
+    box-shadow: 6px 6px 0 #FFFFFF;
 }
 
 .contact-btn:active {
     transform: translateY(1px);
-    box-shadow: 2px 2px 0 var(--text-color);
+    box-shadow: 2px 2px 0 #FFFFFF;
 }
 
 .contact-info-card {
@@ -611,7 +574,7 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 15px;
     padding: 2rem;
-    box-shadow: 5px 5px 0 var(--accent-color);
+    box-shadow: 5px 5px 0 #FFFFFF;
     margin-top: 3rem;
 }
 
@@ -625,7 +588,7 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 50px;
     margin-bottom: 1rem;
-    box-shadow: 2px 2px 0 var(--text-color);
+    box-shadow: 2px 2px 0 #FFFFFF;
 }
 
 .contact-info-card h3 {
@@ -652,13 +615,13 @@ body {
     border: 2px solid var(--text-color);
     border-radius: 12px;
     padding: 0.85rem 1rem;
-    box-shadow: 3px 3px 0 var(--text-color);
+    box-shadow: 3px 3px 0 #FFFFFF;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .social-item:hover {
     transform: translateY(-2px);
-    box-shadow: 5px 5px 0 var(--accent-color);
+    box-shadow: 5px 5px 0 #FFFFFF;
 }
 
 .social-icon {
